@@ -15,4 +15,4 @@ StructureAPI is a plugin for Minecraft Servers (Bukkit/Spigot) that provides a c
 * Substructures, structures may be placed inside other structures (configurable to enable/disable)
 * Restore on server crash (Invalid structures are removed and their owners are refunded)
 
-(https://youtu.be/c7G0psVaBcQ SettlerCraft Demo")
+<iframe width="854" height="480" src="https://www.youtube.com/embed/c7G0psVaBcQ" frameborder="0" allowfullscreen></iframe>
