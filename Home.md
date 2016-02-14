@@ -18,7 +18,7 @@ StructureAPI is a plugin for Minecraft Servers (Bukkit/Spigot) that provides a c
 ## Demo (Youtube)
 https://www.youtube.com/watch?v=c7G0psVaBcQ
 
-## 
+## Quick Start
 1. Download schematics from any website (for example [[http://www.minecraft-schematics.com/|minecraft-schematics.com]])
 1. Place the downloaded schematics within "plugins/SettlerCraft-StructureAPI/generate"
 1. Start the server or execute the command "stt generate plans" in the server console
@@ -26,3 +26,5 @@ https://www.youtube.com/watch?v=c7G0psVaBcQ
 1. Restart or reload the server
 1. Plans are now available in the menu, you can open the menu by either using the /stt menu or /stt shop
 
+**Note:**
+There is a small requirement for loading the schematics into SettlerCraft. All schematics need to be placed in neutral position which means the schematic needs to be aligned to the east (front pointing to west), unless you don't care about it's orientation. You can do this by simply using the command '/stt:rotate [structureid][degrees]' which will rotate a schematic permanently. 
